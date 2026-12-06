@@ -1,0 +1,10 @@
+.git
+node_modules
+dist
+dev-dist
+backend/vendor
+uploads
+.env
+.env.*
+!.env.example
+tests/e2e/last-results.json
